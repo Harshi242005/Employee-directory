@@ -1,0 +1,28 @@
+const employees = [
+  { id: 1, name: "Asha Rao", dept: "Engineering", role: "Frontend Developer", salary: 85000,
+    skills: ["JavaScript", "React", "CSS"], joined: "2021-03-15", active: true,
+    address: { city: "Chennai" }, manager: "Vikram Shah" },
+  { id: 2, name: "Vikram Shah", dept: "Engineering", role: "Engineering Manager", salary: 140000,
+    skills: ["Leadership", "Node.js", "AWS"], joined: "2017-06-01", active: true,
+    address: { city: "Bengaluru" }, manager: null },
+  { id: 3, name: "Meera Iyer", dept: "Design", role: "UX Designer", salary: 78000,
+    skills: ["Figma", "Research"], joined: "2022-01-10", active: true,
+    address: null, manager: "Rohan Das" },
+  { id: 4, name: "Rohan Das", dept: "Design", role: "Design Lead", salary: 110000,
+    skills: ["Figma", "Branding", "Leadership"], joined: "2019-09-23", active: false,
+    address: { city: "Mumbai" }, manager: null },
+  { id: 5, name: "Priya Nair", dept: "HR", role: "HR Executive", salary: 52000,
+    skills: ["Recruiting", "Communication"], joined: "2023-04-05", active: true,
+    manager: "Sunil Kumar" },
+  { id: 6, name: "Sunil Kumar", dept: "HR", role: "HR Manager", salary: 95000,
+    skills: ["Policy", "Leadership"], joined: "2016-11-18", active: true,
+    address: { city: "Coimbatore" }, manager: null },
+  { id: 7, name: "Divya Menon", dept: "Engineering", role: "Backend Developer", salary: 92000,
+    skills: ["Node.js", "SQL", "JavaScript"], joined: "2020-07-29", active: true,
+    address: { city: "Chennai" }, manager: "Vikram Shah" },
+  { id: 8, name: "Karthik S", dept: "Sales", role: "Account Executive", salary: 60000,
+    skills: ["Negotiation", "CRM"], joined: "2024-02-12", active: true,
+    address: { city: "Madurai" }, manager: "Vikram Shah" },
+];
+
+export default employees;
